@@ -1,5 +1,31 @@
 [
   {
+    "id": "445aca94",
+    "slug": "msraquan-xin-kai-yuan-agentkuang-jia-yi-ge-bashpao-ying-yu-s-2026-12-06",
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "summary": "Agent框架也有苦涩的教训",
+    "content": "Agent框架也有苦涩的教训",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/515599.html",
+    "publishedAt": "2026-12-06T04:13:24Z",
+    "category": "行业动态",
+    "tags": [],
+    "imageUrl": ""
+  },
+  {
+    "id": "38428b56",
+    "slug": "huang-ren-xun-huo-gu-zui-hou-de-gu-dian-ceo-zhan-zai-er-ci-c-2026-12-06",
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "summary": "皮衣换成了夹克，没变的是面临的危机。",
+    "content": "皮衣换成了夹克，没变的是面临的危机。",
+    "source": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/515585.html",
+    "publishedAt": "2026-12-06T04:01:42Z",
+    "category": "行业动态",
+    "tags": [],
+    "imageUrl": ""
+  },
+  {
     "id": "b9a7fc25",
     "slug": "deepseekbao-gai-cheng-xun-huan-transformer-4zhang-gpujiu-nen-2026-12-05",
     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
@@ -3869,32 +3895,6 @@
     "source": "量子位",
     "sourceUrl": "https://www.qbitai.com/2026/10/505852.html",
     "publishedAt": "2026-10-27T10:40:12Z",
-    "category": "行业动态",
-    "tags": [],
-    "imageUrl": ""
-  },
-  {
-    "id": "48dd8ff5",
-    "slug": "qiao-bu-si-de-pi-ke-si-kuang-zan-zhong-guo-wu-li-aishu-ju-zh-2026-10-28",
-    "title": "乔布斯的皮克斯，狂赞中国物理AI数据终端",
-    "summary": "顶尖智能汽车玩家的终局，不会停在智能汽车",
-    "content": "顶尖智能汽车玩家的终局，不会停在智能汽车",
-    "source": "量子位",
-    "sourceUrl": "https://www.qbitai.com/2026/10/505830.html",
-    "publishedAt": "2026-10-27T09:54:51Z",
-    "category": "行业动态",
-    "tags": [],
-    "imageUrl": ""
-  },
-  {
-    "id": "ec9a8301",
-    "slug": "physical-rsidi-yi-zhan-bian-li-dian-da-gong-ren-zi-ji-jin-hu-2026-10-28",
-    "title": "Physical RSI第一站！便利店打工“人”自己进化，物理AI飞轮启动了",
-    "summary": "无人在环进店实测啃下长尾场景",
-    "content": "无人在环进店实测啃下长尾场景",
-    "source": "量子位",
-    "sourceUrl": "https://www.qbitai.com/2026/10/505799.html",
-    "publishedAt": "2026-10-27T08:46:12Z",
     "category": "行业动态",
     "tags": [],
     "imageUrl": ""
